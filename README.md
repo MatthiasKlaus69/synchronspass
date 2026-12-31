@@ -12,10 +12,10 @@ Ein Spieler erstellt den Raum, die anderen treten mit dem Raumcode bei. Die Spie
 ## Struktur
 
 - `index.html`: vollständige mobile Weboberfläche mit Aufnahmefunktion und Raumverwaltung.
-- `media/`: drei eigens erstellte stumme Beispielclips und Vorschaubilder.
+- `media/`: drei echte, stumme Filmausschnitte und Vorschaubilder aus historischen Originalfilmen. Quellen und Zeitbereiche: [FILMQUELLEN.md](FILMQUELLEN.md).
 - `backend/game-api.ts`: Quellcode der serverseitigen Spiel-API (Cloudflare Workers / Next-kompatibler Route-Handler).
 - `backend/schema.sql`: Datenbankschema (D1).
-- `make_scenes.py`: Erzeugung der Beispielclips mit Pillow und FFmpeg.
+- `FILMQUELLEN.md`: Provenienz der drei echten Filme und bearbeitete Ausschnitte.
 
 GitHub Pages stellt die statische Oberfläche bereit. Für die Räume, Aufnahmen, Medien und Abstimmung verwendet sie den bereits laufenden Spielserver. Der Server akzeptiert Browserzugriffe von der GitHub-Pages-Origin; beim eigenen Hosting müssen API-Origin und CORS-Freigabe entsprechend angepasst werden. Für einen eigenen Server werden D1- und R2-Bindings (`DB`, `BUCKET`) benötigt. Diese Infrastruktur wird von GitHub Pages nicht bereitgestellt.
 

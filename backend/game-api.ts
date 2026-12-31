@@ -1,9 +1,9 @@
 import { env } from "cloudflare:workers";
 export const dynamic = "force-dynamic";
 const scenes:any = {
-  restaurant:{id:'restaurant', title:'Das seltsame Abendessen', url:'/media/restaurant.mp4', start:0, end:15},
-  koffer:{id:'koffer', title:'Der falsche Koffer', url:'/media/koffer.mp4', start:0, end:15},
-  orbit:{id:'orbit', title:'Houston, wir haben Hunger', url:'/media/orbit.mp4', start:0, end:15}
+  restaurant:{id:'restaurant', title:'The Cook (1918)', url:'/media/restaurant.mp4', start:0, end:15},
+  koffer:{id:'koffer', title:'The Kiss (1896)', url:'/media/koffer.mp4', start:0, end:13},
+  orbit:{id:'orbit', title:'Cleopatra (1917)', url:'/media/orbit.mp4', start:0, end:15}
 };
 const fail=(message:string,status=400)=>Response.json({error:message},{status,headers:{'Cache-Control':'no-store'}});
 const result=(data:any)=>Response.json(data,{headers:{'Cache-Control':'no-store'}});
